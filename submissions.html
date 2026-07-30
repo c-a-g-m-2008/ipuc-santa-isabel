@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registros de visitantes - IPUC Santa Isabel</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero single-page-hero">
+      <nav class="navbar">
+        <a href="index.html" class="brand">
+          <img src="assets/images/logo-ipuc-santa-isabel.jpg" alt="Logo IPUC Santa Isabel" class="logo" />
+          <span>IPUC Santa Isabel</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html#inicio">Inicio</a></li>
+          <li><a href="index.html#nosotros">Nosotros</a></li>
+          <li><a href="index.html#eventos">Servicios</a></li>
+          <li><a href="index.html#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <section class="hero-content">
+        <div>
+          <p class="eyebrow">Registros</p>
+          <h1>Visitas registradas</h1>
+          <p class="hero-text">
+            Aquí puedes revisar los datos de las personas que han enviado el formulario.
+          </p>
+        </div>
+      </section>
+    </header>
+
+    <main class="section">
+      <h2>Datos de visitantes</h2>
+      <p class="info-text">
+        Marca como leído cuando ya hayas atendido la visita y elimina registros no deseados. Estas acciones se guardan en el servidor local.
+      </p>
+      <div class="table-card">
+        <table id="visitas-table">
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Contacto</th>
+              <th>Mensaje</th>
+              <th>Fecha</th>
+              <th>Estado</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>IPUC Santa Isabel © <span id="year"></span></p>
+    </footer>
+
+    <script src="submissions.js"></script>
+  </body>
+</html>

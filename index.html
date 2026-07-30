@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IPUC Santa Isabel</title>
+    <meta
+      name="description"
+      content="Página inicial de la Iglesia Pentecostal Unida Colombia Santa Isabel"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="navbar">
+        <a href="#inicio" class="brand">
+          <img src="assets/images/logo-ipuc-santa-isabel.jpg" alt="Logo IPUC Santa Isabel" class="logo" />
+          <span>IPUC Santa Isabel</span>
+        </a>
+        <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+        <ul class="nav-links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#eventos">Eventos</a></li>
+          <li><a href="gallery.html">Galería</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <section id="inicio" class="hero-content">
+        <div>
+          <p class="eyebrow">Bienvenidos a nuestra iglesia</p>
+          <h1>IPUC Santa Isabel - Cristales - Cali
+          </h1>
+          <p class="hero-text">
+            Una iglesia que comparte fe, amor y esperanza en cada encuentro.
+          </p>
+          <a href="#contacto" class="btn-primary">Contáctanos</a>
+        </div>
+      </section>
+    </header>
+
+    <section id="portada" class="section image-section">
+      <h2>Información útil</h2>
+      <div class="image-card">
+        <img src="assets/images/portada-ipuc.png" alt="Portada IPUC con horarios y direcciones" />
+      </div>
+    </section>
+
+    <main>
+      <section id="nosotros" class="section">
+        <h2>Sobre nosotros</h2>
+        <p>
+          Somos una iglesia comprometida con servir a la comunidad, fortalecer la
+          fe y acompañar a cada familia en su caminar espiritual.
+        </p>
+      </section>
+
+      <section id="eventos" class="section alt-section">
+        <h2>Días de servicio</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Martes</h3>
+            <p>7:00 p. m.</p>
+          </article>
+          <article class="card">
+            <h3>Jueves</h3>
+            <p>7:00 p. m.</p>
+          </article>
+          <article class="card">
+            <h3>Sábados</h3>
+            <p>7:00 p. m.</p>
+          </article>
+          <article class="card">
+            <h3>Domingos</h3>
+            <p>10:00 a. m. / 6:00 p. m.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Visítanos</h2>
+        <form id="visit-form" class="form-card">
+          <label>
+            Nombre completo
+            <input type="text" name="nombre" required />
+          </label>
+          <label>
+            Correo electrónico o teléfono
+            <input type="text" name="contacto" placeholder="Correo o número de teléfono" required />
+          </label>
+          <label>
+            Mensaje
+            <textarea name="mensaje" rows="4" required></textarea>
+          </label>
+          <button type="submit" class="btn-primary">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <footer id="contacto" class="footer">
+      <p>IPUC Santa Isabel © <span id="year"></span></p>
+      <p>Contáctanos por redes o por el número indicado en la iglesia.</p>
+    </footer>
+
+    <div class="lightbox" id="gallery-lightbox" aria-hidden="true">
+      <button class="lightbox-close" id="gallery-close" aria-label="Cerrar galería">×</button>
+      <div class="lightbox-content">
+        <img id="lightbox-image" src="" alt="Imagen ampliada de la galería" />
+        <p id="lightbox-caption"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

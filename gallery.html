@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galería IPUC Santa Isabel</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero single-page-hero">
+      <nav class="navbar">
+        <a href="index.html" class="brand">
+          <img src="assets/images/logo-ipuc-santa-isabel.jpg" alt="Logo IPUC Santa Isabel" class="logo" />
+          <span>IPUC Santa Isabel</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html#inicio">Inicio</a></li>
+          <li><a href="index.html#nosotros">Nosotros</a></li>
+          <li><a href="index.html#eventos">Eventos</a></li>
+          <li><a href="gallery.html">Galería</a></li>
+          <li><a href="index.html#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <section class="hero-content">
+        <div>
+          <p class="eyebrow">Galería</p>
+          <h1>Imágenes de la iglesia</h1>
+          <p class="hero-text">
+            Explora fotos de nuestros espacios, servicios y comunidad.
+          </p>
+        </div>
+      </section>
+    </header>
+
+    <main class="section gallery-section">
+      <h2>Galería de la iglesia</h2>
+      <p class="section-description">
+        Una selección de fotos de nuestra iglesia, los servicios y la comunidad.
+      </p>
+      <div class="gallery-grid">
+        <img src="assets/images/galeria-0.jpg" alt="Galería IPUC Santa Isabel 0" data-full="assets/images/galeria-0.jpg" />
+        <img src="assets/images/galeria-1.jpg" alt="Galería IPUC Santa Isabel 1" data-full="assets/images/galeria-1.jpg" />
+        <img src="assets/images/galeria-2.jpg" alt="Galería IPUC Santa Isabel 2" data-full="assets/images/galeria-2.jpg" />
+        <img src="assets/images/galeria-3.jpg" alt="Galería IPUC Santa Isabel 3" data-full="assets/images/galeria-3.jpg" />
+        <img src="assets/images/galeria-4.jpg" alt="Galería IPUC Santa Isabel 4" data-full="assets/images/galeria-4.jpg" />
+        <img src="assets/images/galeria-5.jpg" alt="Galería IPUC Santa Isabel 5" data-full="assets/images/galeria-5.jpg" />
+        <img src="assets/images/galeria-6.jpg" alt="Galería IPUC Santa Isabel 6" data-full="assets/images/galeria-6.jpg" />
+        <img src="assets/images/galeria-7.jpg" alt="Galería IPUC Santa Isabel 7" data-full="assets/images/galeria-7.jpg" />
+        <img src="assets/images/galeria-8.jpg" alt="Galería IPUC Santa Isabel 8" data-full="assets/images/galeria-8.jpg" />
+        <img src="assets/images/galeria-9.jpg" alt="Galería IPUC Santa Isabel 9" data-full="assets/images/galeria-9.jpg" />
+        <img src="assets/images/galeria-10.jpg" alt="Galería IPUC Santa Isabel 10" data-full="assets/images/galeria-10.jpg" />
+      </div>
+    </main>
+
+    <div class="lightbox" id="gallery-lightbox" aria-hidden="true">
+      <button class="lightbox-close" id="gallery-close" aria-label="Cerrar galería">×</button>
+      <div class="lightbox-content">
+        <img id="lightbox-image" src="" alt="Imagen ampliada de la galería" />
+        <p id="lightbox-caption"></p>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>IPUC Santa Isabel © <span id="year"></span></p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
